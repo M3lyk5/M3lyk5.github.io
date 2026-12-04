@@ -37,41 +37,28 @@ body {font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16
 }
 
 
-.accordion {
-    width: 100%;
-}
-
-.accordion-item {
-    padding: 25px 0;
-}
 
 .accordion summary {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    cursor: pointer;
-    font-size: 22px;
-    font-weight: normal;
     list-style: none;
 }
+
 .accordion summary::-webkit-details-marker {
     display: none;
 }
-.accordion summary::marker {
-    content: "";
-}
+
+/* Custom arrow */
 .accordion summary::after {
     content: "⌄";
-    font-size: 22px;
+    display: inline-block;
+    font-size: 16px;
     font-weight: 300;
     margin-left: auto;
     line-height: 1;
+    transform: rotate(0deg);
     transition: transform 0.3s ease;
 }
+
+/* Rotate when open */
 .accordion details[open] summary::after {
     transform: rotate(180deg);
-}
-.accordion-content p {
-    margin: 0;
-    padding: 0;
 }
