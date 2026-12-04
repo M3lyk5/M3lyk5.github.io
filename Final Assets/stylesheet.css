@@ -38,27 +38,82 @@ body {font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16
 
 
 
-.accordion summary {
-    list-style: none;
+.accordion {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  color: #1a1a1a;
+  max-width: 800px;
 }
 
-.accordion summary::-webkit-details-marker {
-    display: none;
+.accordion-item {
+  margin-bottom: 1.75rem;
 }
 
-/* Custom arrow */
-.accordion summary::after {
-    content: "⌄";
-    display: inline-block;
-    font-size: 16px;
-    font-weight: 300;
-    margin-left: auto;
-    line-height: 1;
-    transform: rotate(0deg);
-    transition: transform 0.3s ease;
+.accordion-header {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  margin-bottom: 1.1rem;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  cursor: pointer;
 }
 
-/* Rotate when open */
-.accordion details[open] summary::after {
-    transform: rotate(180deg);
+.cv-accordion {
+  --bs-accordion-bg: transparent;
+  --bs-accordion-active-bg: transparent;
+  --bs-accordion-active-color: #1a1a1a;
+  --bs-accordion-btn-color: #1a1a1a;
+  --bs-accordion-color: #1a1a1a;
+  --bs-accordion-border-width: 0;
+  --bs-accordion-btn-focus-box-shadow: none;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  max-width: 800px;
+}
+
+.cv-accordion .accordion-item {
+  margin-bottom: 1.75rem;
+}
+
+.cv-accordion .accordion-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: auto;
+  padding: 0;
+  margin-bottom: 1.1rem;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: none;
+}
+
+.cv-accordion .accordion-button:not(.collapsed) {
+  box-shadow: none;
+}
+
+.cv-accordion .accordion-body {
+  padding: 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.cv-accordion .cv-entry {
+  margin-bottom: 1.25rem;
+}
+
+.cv-accordion .cv-entry:last-child {
+  margin-bottom: 0;
+}
+
+.cv-accordion .cv-entry p {
+  margin: 0;
+}
+
+.cv-accordion .awards-list p {
+  margin: 0 0 0.25rem 0;
 }
