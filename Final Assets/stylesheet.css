@@ -3,3 +3,7 @@ a {
   text-decoration: none; 
   color: inherit;        
 }
+.topnav {
+  hover-bold:hover
+    font-weight: bold;
+  }
