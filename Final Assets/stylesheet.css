@@ -53,3 +53,7 @@ body {font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16
     font-size: 22px;
     font-weight: normal;
 }
+.accordion-content p {
+    margin: 0;
+    padding: 0;
+}
