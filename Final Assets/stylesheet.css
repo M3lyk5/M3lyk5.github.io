@@ -1,4 +1,4 @@
-body {font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16px;}
+body {font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; font-size: 16px;}
 .navbar {
     background-color: white;
     width: 100%;
@@ -44,15 +44,19 @@ body {font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16
   max-width: 800px;
 }
 
-.accordion-item {
+.accordion details {
+  border: none;
   margin-bottom: 1.75rem;
 }
 
-.accordion-header {
+.accordion summary {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   list-style: none;
+  border: none;
+  background: none;
+  padding: 0;
   margin-bottom: 1.1rem;
   font-size: 0.72rem;
   font-weight: 400;
@@ -62,58 +66,47 @@ body {font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16
   cursor: pointer;
 }
 
-.cv-accordion {
-  --bs-accordion-bg: transparent;
-  --bs-accordion-active-bg: transparent;
-  --bs-accordion-active-color: #1a1a1a;
-  --bs-accordion-btn-color: #1a1a1a;
-  --bs-accordion-color: #1a1a1a;
-  --bs-accordion-border-width: 0;
-  --bs-accordion-btn-focus-box-shadow: none;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
-  max-width: 800px;
+.accordion summary::-webkit-details-marker {
+  display: none;
 }
 
-.cv-accordion .accordion-item {
-  margin-bottom: 1.75rem;
+.accordion summary:focus,
+.accordion summary:focus-visible {
+  outline: none;
 }
 
-.cv-accordion .accordion-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  width: auto;
-  padding: 0;
-  margin-bottom: 1.1rem;
-  font-size: 0.72rem;
-  font-weight: 400;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  box-shadow: none;
+/* CSS-only chevron using an L-shaped border rotated 45deg */
+.accordion summary::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-right: 1.2px solid currentColor;
+  border-bottom: 1.2px solid currentColor;
+  transform: rotate(-45deg); /* Points right when closed */
+  transition: transform 0.2s ease;
 }
 
-.cv-accordion .accordion-button:not(.collapsed) {
-  box-shadow: none;
+.accordion details[open] summary::after {
+  transform: rotate(45deg); /* Points down when open */
 }
 
-.cv-accordion .accordion-body {
-  padding: 0;
+.accordion-content {
   font-size: 0.95rem;
   line-height: 1.4;
 }
 
-.cv-accordion .cv-entry {
+.cv-entry {
   margin-bottom: 1.25rem;
 }
 
-.cv-accordion .cv-entry:last-child {
+.cv-entry:last-child {
   margin-bottom: 0;
 }
 
-.cv-accordion .cv-entry p {
+.cv-entry p {
   margin: 0;
 }
 
-.cv-accordion .awards-list p {
+.awards-list p {
   margin: 0 0 0.25rem 0;
 }
