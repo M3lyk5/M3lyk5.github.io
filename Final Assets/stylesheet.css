@@ -1,4 +1,9 @@
-body {font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; font-size: 16px;}
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #1a1a1a;
+}
 .navbar {
     background-color: white;
     width: 100%;
