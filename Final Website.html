@@ -4,21 +4,54 @@
     <title>Mely Kornfeld</title>
 </head>
 <body>
-<ul class="nav">
-  <li class="nav-item">
-    <a class="nav-link active" aria-current="page" href="#">Active</a>
-  </li>
-  <li class="nav-item">
-     <a class = "nav-link active" href="Final Assets/Published Work.html" target="_blank">Published Work</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link active" href="Final Assets/Blog.html" target="_blank">Blog</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link active" href="Final Assets/About.html" target="_blank">About</a>
-  </li>
-</ul>
+  <nav class="navbar">
+    <div class="logo">Mely KOrnfeld</div>
+
+    <ul>
+        <li><a href="Final Assets/Published Work.html" target="_blank">Published Work</a></li>
+        <li><a href="Final Assets/Blog.html" target="_blank">Blog</a></li>
+        <li><a href="Final Assets/About.html" target="_blank">About</a></li>
+    </ul>
+</nav>
 </body>
 <style>
 body {font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16px;}
+.navbar {
+    background-color: white;
+    width: 100%;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    box-sizing: border-box;
+}
+
+/* Website logo */
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Navigation links */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Link styling */
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Hover effect */
+.navbar ul li a:hover {
+    color: #00bcd4;
+}
 </style>
