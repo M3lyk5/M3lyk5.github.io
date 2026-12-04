@@ -31,5 +31,25 @@ body {font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 16
 }
 
 .navbar ul li a:hover {
-    color: #00bcd4;
+    color: black;
+    font-weight: bold;
+      cursor: pointer;
+}
+
+
+.accordion {
+    width: 100%;
+}
+
+.accordion-item {
+    padding: 25px 0;
+}
+
+.accordion-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-size: 22px;
+    font-weight: normal;
 }
