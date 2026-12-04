@@ -134,3 +134,15 @@ a[href^="mailto:"]:hover {
     font-weight: bold;
       cursor: pointer;
 }
+.email-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+.email-link:hover {
+  text-decoration: underline;
+}
