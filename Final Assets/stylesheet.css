@@ -41,7 +41,7 @@ body {font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Helvetica Neue",
 .accordion {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
   color: #1a1a1a;
-  max-width: 800px;
+  max-width: 1000px;
 }
 
 .accordion details {
@@ -75,7 +75,6 @@ body {font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Helvetica Neue",
   outline: none;
 }
 
-/* CSS-only chevron using an L-shaped border rotated 45deg */
 .accordion summary::after {
   content: "";
   width: 5px;
@@ -109,4 +108,15 @@ body {font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Helvetica Neue",
 
 .awards-list p {
   margin: 0 0 0.25rem 0;
+}
+a[href^="mailto:"] {
+  color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a[href^="mailto:"]:hover {
+   color: black;
+    font-weight: bold;
+      cursor: pointer;
 }
