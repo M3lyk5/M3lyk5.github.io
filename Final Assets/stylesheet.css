@@ -242,7 +242,7 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 
 .logo-footer {
     width: 100%;
-    height: 100px;
+    height: clamp(90px, 12vw, 150px);
     background-color: white;
     overflow: hidden;
     display: flex;
@@ -252,9 +252,9 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 .ticker-track {
     display: flex;
     align-items: center;
-    gap: 100px;
+    gap: clamp(40px, 8vw, 120px);
     width: max-content;
-    animation: ticker-scroll 15s linear infinite;
+    animation: ticker-scroll 12s linear infinite;
 }
 
 .ticker-item {
@@ -265,8 +265,8 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 }
 
 .ticker-item img {
-    width: 45px;
-    height: 45px;
+    width: clamp(100px, 13vw, 200px);
+    height: clamp(200px, 26vw, 400px);
     object-fit: contain;
     animation: logo-spin 5s linear infinite;
 }
