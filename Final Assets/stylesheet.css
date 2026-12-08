@@ -25,7 +25,7 @@ strong {
 }
 
 .logo {
-    color: black;
+    color: rgb(253, 2, 90);
     font-size: 16px;
     font-weight: 400;
 }
@@ -137,3 +137,119 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
     font-weight: bold;
       cursor: pointer;}
    
+
+
+.slideshow {
+    max-width: 620px;
+    width: 100%;
+    margin: 0 auto 55px;
+    position: relative;
+}
+
+
+
+.slideshow input {
+    display: none;
+}
+
+
+
+.slides {
+    width: 100%;
+    position: relative;
+}
+
+.slide {
+    display: none;
+    position: relative;
+    width: 100%;
+}
+
+
+.slide img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+
+#slide1:checked ~ .slides .s1 {
+    display: block;
+}
+
+#slide2:checked ~ .slides .s2 {
+    display: block;
+}
+
+#slide3:checked ~ .slides .s3 {
+    display: block;
+}
+#slide4:checked ~ .slides .s4 {
+    display: block;
+}
+#slide5:checked ~ .slides .s5 {
+    display: block;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 22px;
+    padding: 12px;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.3s;
+}
+
+.prev {
+    left: 0;
+}
+
+.next {
+    right: 0;
+}
+
+.prev:hover, .next:hover {
+    color: #ccc;
+}
+
+/* Navigation dots */
+
+.navigation {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin: 0 4px;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#slide1:checked ~ .navigation label:nth-child(1),
+#slide2:checked ~ .navigation label:nth-child(2),
+#slide3:checked ~ .navigation label:nth-child(3),
+#slide4:checked ~ .navigation label:nth-child(4),
+#slide5:checked ~ .navigation label:nth-child(5) {
+    background: #222;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+    .slideshow {
+        width: 100%;
+    }
+
+    .slide img {
+        height: 280px;
+    }
+}
