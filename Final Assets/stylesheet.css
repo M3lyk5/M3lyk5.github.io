@@ -38,6 +38,12 @@ strong {
     font-weight: 400;
 }
 
+.logo img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    vertical-align: middle;
+}
 .navbar ul {
     list-style: none;
     display: flex;
