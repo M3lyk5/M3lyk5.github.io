@@ -1,3 +1,11 @@
+*{box-sizing: border-box;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
 body {
   font-family: Times New Roman, Times, serif;
   font-size: 0.95rem;
@@ -20,20 +28,20 @@ strong {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 30px;
+    padding: 0 clamp(30px, 4vw, 60px);
     box-sizing: border-box;
 }
 
 .logo {
     color: rgb(253, 2, 90);
-    font-size: 16px;
+    font-size:16px;
     font-weight: 400;
 }
 
 .navbar ul {
     list-style: none;
     display: flex;
-    gap: 30px;
+    gap: clamp(10px, 3vw, 60px);
     margin: 0;
     padding: 0;
 }
@@ -55,16 +63,16 @@ strong {
 }
 
 
-
 .accordion {
   font-family: Times New Roman, Times, serif;
   color: #1a1a1a;
   max-width: 1000px;
+  width: 100%;
 }
 
 .accordion details {
   border: none;
-  margin-bottom: 1.75rem;
+  margin-bottom: clamp(1rem, 2vw, 1.75rem);
 }
 
 .accordion summary {
@@ -75,7 +83,7 @@ strong {
   border: none;
   background: none;
   padding: 0;
-  margin-bottom: 1.1rem;
+  margin-bottom: clamp(0.75rem, 1.5vw, 1.1rem);
   font-size: 0.72rem;
   font-weight: 400;
   letter-spacing: 0.04em;
@@ -141,7 +149,7 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 .slideshow {
     max-width: 620px;
     width: 100%;
-    margin: 45px auto 55px;
+    margin: clamp(25px, 5vw, 45px) auto clamp(25px, 5vw, 55px);
     position: relative;
 }
 
@@ -165,7 +173,7 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 
 .slide img {
     width: 100%;
-    height: 450px;
+    height: clamp(220px, 55vw, 450px);
     object-fit: cover;
     display: block;
 }
@@ -199,7 +207,7 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 
 .navigation {
     text-align: center;
-    margin-top: 15px;
+    margin-top: clamp(10px, 2vw, 15px);
 }
 
 .dot {
@@ -222,14 +230,6 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 }
 
 
-
-/* Mobile responsiveness */
-
-@media (max-width: 600px) {
-    .slide img {
-        height: 280px;
-    }
-}
 
 
 
