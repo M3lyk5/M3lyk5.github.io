@@ -141,7 +141,7 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 .slideshow {
     max-width: 620px;
     width: 100%;
-    margin: 0 auto 55px;
+    margin: 45px auto 55px;
     position: relative;
 }
 
