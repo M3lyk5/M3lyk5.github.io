@@ -138,9 +138,6 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
       cursor: pointer;}
    
 
-
-/* IMAGE SLIDESHOW */
-
 .slideshow {
     max-width: 620px;
     width: 100%;
@@ -148,43 +145,23 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
     position: relative;
 }
 
-/* Hide radio buttons */
-
 .slideshow input[type="radio"] {
     display: none;
 }
 
-/* Hide all slides */
-
 .slideshow .slide {
-    display: none;
-    position: relative;
-    width: 100%;
+    display: none !important;
 }
 
-/* Show selected slide */
 
-#slide1:checked ~ .slides .s1 {
-    display: block;
-}
-
-#slide2:checked ~ .slides .s2 {
-    display: block;
-}
-
-#slide3:checked ~ .slides .s3 {
-    display: block;
-}
-
-#slide4:checked ~ .slides .s4 {
-    display: block;
-}
-
+#slide1:checked ~ .slides .s1,
+#slide2:checked ~ .slides .s2,
+#slide3:checked ~ .slides .s3,
+#slide4:checked ~ .slides .s4,
 #slide5:checked ~ .slides .s5 {
-    display: block;
+    display: block !important;
 }
 
-/* Image sizing */
 
 .slide img {
     width: 100%;
@@ -193,7 +170,7 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
     display: block;
 }
 
-/* Arrows */
+
 
 .prev, .next {
     position: absolute;
@@ -219,7 +196,6 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
     color: #ccc;
 }
 
-/* Navigation dots */
 
 .navigation {
     text-align: center;
@@ -237,8 +213,6 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
     transition: background 0.3s;
 }
 
-/* Active dot */
-
 #slide1:checked ~ .navigation label:nth-child(1),
 #slide2:checked ~ .navigation label:nth-child(2),
 #slide3:checked ~ .navigation label:nth-child(3),
@@ -246,6 +220,8 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 #slide5:checked ~ .navigation label:nth-child(5) {
     background: #222;
 }
+
+
 
 /* Mobile responsiveness */
 
