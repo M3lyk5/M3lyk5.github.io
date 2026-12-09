@@ -1,0 +1,145 @@
+
+/*Text styles for A Wrinkle From the Sun*/
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: Times New Roman, Times, serif;;
+}
+
+.page {
+  padding-block: clamp(48px, 8vw, 96px);
+  padding-inline: clamp(20px, 4vw, 40px);
+}
+
+.article {
+  max-inline-size: 620px;
+  margin-inline: auto;
+  margin-top: -75px;
+}
+
+.article-header {
+  margin-block-end: 52px;
+  text-align: center;
+  color: #1e1e1e;
+}
+
+.article-header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.article-credit {
+  max-inline-size: 646px;
+  margin: 11px auto 0;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.article-body {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.5;
+  text-align: start;
+}
+.article-body p {
+  margin: 0;
+}
+.article-body p + p {
+  margin-block-start: 1.5em;
+}
+
+/* Wrinkle from the Sun image slide show styles */
+
+.slideshow {
+    max-width: 620px;
+    width: 100%;
+    margin: clamp(25px, 5vw, 45px) auto clamp(25px, 5vw, 55px);
+    position: relative;
+}
+
+.slideshow input[type="radio"] {
+    display: none;
+}
+
+.slideshow .slide {
+    display: none !important;
+}
+
+
+#slide1:checked ~ .slides .s1,
+#slide2:checked ~ .slides .s2,
+#slide3:checked ~ .slides .s3,
+#slide4:checked ~ .slides .s4,
+#slide5:checked ~ .slides .s5 {
+    display: block !important;
+}
+
+
+.slide img {
+    width: 100%;
+    height: clamp(220px, 55vw, 450px);
+    object-fit: cover;
+    display: block;
+}
+
+
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 22px;
+    padding: 12px;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.3s;
+}
+
+.prev {
+    left: 0;
+}
+
+.next {
+    right: 0;
+}
+
+.prev:hover, .next:hover {
+    color: #ccc;
+}
+
+
+.navigation {
+    text-align: center;
+    margin-top: clamp(10px, 2vw, 15px);
+}
+
+.dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin: 0 4px;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#slide1:checked ~ .navigation label:nth-child(1),
+#slide2:checked ~ .navigation label:nth-child(2),
+#slide3:checked ~ .navigation label:nth-child(3),
+#slide4:checked ~ .navigation label:nth-child(4),
+#slide5:checked ~ .navigation label:nth-child(5) {
+    background: #222;
+}

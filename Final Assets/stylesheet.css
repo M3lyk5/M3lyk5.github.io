@@ -1,10 +1,12 @@
+
+/* General Styles */
+
 *{box-sizing: border-box;
 }
 img {
   max-width: 100%;
   height: auto;
 }
-
 
 body {
   font-family: Times New Roman, Times, serif;
@@ -14,6 +16,8 @@ body {
   line-height: 1.45;
   color: #1a1a1a;
 }
+
+/*Logo and Navbar Styles*/
 
 .logo,
 .navbar ul li a,
@@ -71,6 +75,7 @@ strong {
   font-weight: bold;
 }
 
+/* About Page Accordion Styles */
 
 .accordion {
   font-family: Times New Roman, Times, serif;
@@ -144,6 +149,9 @@ strong {
 .awards-list p {
   margin: 0 0 0.25rem 0;
 }
+
+/* Contact link styles */
+
 a[href^="mailto:"] {
   color: #1a1a1a;
   text-decoration: none;
@@ -154,6 +162,7 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
     font-weight: bold;
       cursor: pointer;}
    
+/* Wrinkle from the Sun image slide show styles */
 
 .slideshow {
     max-width: 620px;
@@ -239,6 +248,7 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 }
 
 
+/* Logo Footer Styles */
 
 .logo-footer {
     width: 100%;
