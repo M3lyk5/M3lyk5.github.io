@@ -167,7 +167,7 @@ a { color: #1a1a1a;
     }
 
     .slideshow {
-        margin: 35px 0 45px;
+        margin: 35px auto 45px;
     }
 
     .slide img {
@@ -203,7 +203,7 @@ a { color: #1a1a1a;
     }
 
     .slideshow {
-        margin: 25px 0;
+        margin: 25px auto;
     }
 
     .slide img {

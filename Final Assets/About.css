@@ -1,4 +1,11 @@
 
+/* About Page Navigation Styles */
+.navbar ul li:last-child {
+    font-weight: bold;
+} 
+
+
+
 /* About Page Accordion Styles */
 
 .accordion {
