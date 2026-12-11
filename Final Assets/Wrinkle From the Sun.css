@@ -13,8 +13,8 @@ body {
 }
 
 .page {
-  padding-block: clamp(48px, 8vw, 96px);
-  padding-inline: clamp(20px, 4vw, 40px);
+  padding-block: 96px;
+  padding-inline: 40px;
 }
 
 .article {
@@ -64,7 +64,7 @@ body {
 .slideshow {
     max-width: 620px;
     width: 100%;
-    margin: clamp(25px, 5vw, 45px) auto clamp(25px, 5vw, 55px);
+    margin: 45px 0 55px;
     position: relative;
 }
 
@@ -88,7 +88,7 @@ body {
 
 .slide img {
     width: 100%;
-    height: clamp(220px, 55vw, 450px);
+    height: 450px;
     object-fit: cover;
     display: block;
 }
@@ -122,7 +122,7 @@ body {
 
 .navigation {
     text-align: center;
-    margin-top: clamp(10px, 2vw, 15px);
+    margin-top: 15px;
 }
 
 .dot {
@@ -142,4 +142,80 @@ body {
 #slide4:checked ~ .navigation label:nth-child(4),
 #slide5:checked ~ .navigation label:nth-child(5) {
     background: #222;
+}
+
+
+/* Back to Published Work button styles */
+a { color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 600; }
+ a:hover {color: rgb(253, 2, 90);
+    font-weight: bold;
+      cursor: pointer;}
+
+      /* Responsiveness */
+      /*Tablet Styles*/
+      @media screen and (max-width: 1024px) {
+
+    .page {
+        padding-block: 70px;
+        padding-inline: 30px;
+    }
+
+    .article {
+        margin-top: -50px;
+    }
+
+    .slideshow {
+        margin: 35px 0 45px;
+    }
+
+    .slide img {
+        height: 350px;
+    }
+}
+/*Mobile Styles*/
+@media screen and (max-width: 600px) {
+
+    .page {
+        padding-block: 48px;
+        padding-inline: 20px;
+    }
+
+    .article {
+        margin-top: -30px;
+    }
+
+    .article-header {
+        margin-block-end: 35px;
+    }
+
+    .article-header h1 {
+        font-size: 21px;
+    }
+
+    .article-credit {
+        font-size: 14px;
+    }
+
+    .article-body {
+        font-size: 15px;
+    }
+
+    .slideshow {
+        margin: 25px 0;
+    }
+
+    .slide img {
+        height: 220px;
+    }
+
+    .prev, .next {
+        font-size: 18px;
+        padding: 8px;
+    }
+
+    .navigation {
+        margin-top: 10px;
+    }
 }

@@ -32,7 +32,7 @@ strong {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 clamp(30px, 4vw, 60px);
+    padding: 0 60px;
     box-sizing: border-box;
 }
 
@@ -54,7 +54,7 @@ strong {
 .navbar ul {
     list-style: none;
     display: flex;
-    gap: clamp(10px, 3vw, 60px);
+    gap: 60px;
     margin: 0;
     padding: 0;
 }
@@ -75,184 +75,12 @@ strong {
   font-weight: bold;
 }
 
-/* About Page Accordion Styles */
-
-.accordion {
-  font-family: Times New Roman, Times, serif;
-  color: #1a1a1a;
-  max-width: 1000px;
-  width: 100%;
-}
-
-.accordion details {
-  border: none;
-  margin-bottom: clamp(1rem, 2vw, 1.75rem);
-}
-
-.accordion summary {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  list-style: none;
-  border: none;
-  background: none;
-  padding: 0;
-  margin-bottom: clamp(0.75rem, 1.5vw, 1.1rem);
-  font-size: 0.72rem;
-  font-weight: 400;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #1a1a1a;
-  cursor: pointer;
-}
-
-.accordion summary::-webkit-details-marker {
-  display: none;
-}
-
-.accordion summary:focus,
-.accordion summary:focus-visible {
-  outline: none;
-}
-
-.accordion summary::after {
-  content: "";
-  width: 5px;
-  height: 5px;
-  border-right: 1.2px solid currentColor;
-  border-bottom: 1.2px solid currentColor;
-  transform: rotate(-45deg); 
-  transition: transform 0.2s ease;
-}
-
-.accordion details[open] summary::after {
-  transform: rotate(45deg); 
-}
-
-.accordion-content {
-  font-size: 0.95rem;
-  line-height: 1.4;
-}
-
-.cv-entry {
-  margin-bottom: 1.25rem;
-}
-
-.cv-entry:last-child {
-  margin-bottom: 0;
-}
-
-.cv-entry p {
-  margin: 0;
-}
-
-.awards-list p {
-  margin: 0 0 0.25rem 0;
-}
-
-/* Contact link styles */
-
-a[href^="mailto:"] {
-  color: #1a1a1a;
-  text-decoration: none;
-  font-weight: 600;
-}
-
-a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
-    font-weight: bold;
-      cursor: pointer;}
-   
-/* Wrinkle from the Sun image slide show styles */
-
-.slideshow {
-    max-width: 620px;
-    width: 100%;
-    margin: clamp(25px, 5vw, 45px) auto clamp(25px, 5vw, 55px);
-    position: relative;
-}
-
-.slideshow input[type="radio"] {
-    display: none;
-}
-
-.slideshow .slide {
-    display: none !important;
-}
-
-
-#slide1:checked ~ .slides .s1,
-#slide2:checked ~ .slides .s2,
-#slide3:checked ~ .slides .s3,
-#slide4:checked ~ .slides .s4,
-#slide5:checked ~ .slides .s5 {
-    display: block !important;
-}
-
-
-.slide img {
-    width: 100%;
-    height: clamp(220px, 55vw, 450px);
-    object-fit: cover;
-    display: block;
-}
-
-
-
-.prev, .next {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    color: white;
-    font-size: 22px;
-    padding: 12px;
-    cursor: pointer;
-    user-select: none;
-    transition: color 0.3s;
-}
-
-.prev {
-    left: 0;
-}
-
-.next {
-    right: 0;
-}
-
-.prev:hover, .next:hover {
-    color: #ccc;
-}
-
-
-.navigation {
-    text-align: center;
-    margin-top: clamp(10px, 2vw, 15px);
-}
-
-.dot {
-    display: inline-block;
-    width: 7px;
-    height: 7px;
-    margin: 0 4px;
-    border-radius: 50%;
-    background: #ccc;
-    cursor: pointer;
-    transition: background 0.3s;
-}
-
-#slide1:checked ~ .navigation label:nth-child(1),
-#slide2:checked ~ .navigation label:nth-child(2),
-#slide3:checked ~ .navigation label:nth-child(3),
-#slide4:checked ~ .navigation label:nth-child(4),
-#slide5:checked ~ .navigation label:nth-child(5) {
-    background: #222;
-}
-
 
 /* Logo Footer Styles */
 
 .logo-footer {
     width: 100%;
-    height: clamp(90px, 12vw, 150px);
+    height: 150px;
     background-color: white;
     overflow: hidden;
     display: flex;
@@ -262,7 +90,7 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 .ticker-track {
     display: flex;
     align-items: center;
-    gap: clamp(40px, 8vw, 120px);
+    gap: 120px;
     width: max-content;
     animation: ticker-scroll 12s linear infinite;
 }
@@ -275,8 +103,8 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
 }
 
 .ticker-item img {
-    width: clamp(100px, 13vw, 200px);
-    height: clamp(200px, 26vw, 400px);
+    width: 200px;
+    height: 400px;
     object-fit: contain;
     animation: logo-spin 5s linear infinite;
 }
@@ -296,5 +124,69 @@ a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
     }
     to {
         transform: rotate(360deg);
+    }
+}
+
+/* Responsive Styles */
+
+/* Tablet Styles */
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+        padding: 0 30px;
+    }
+
+    .navbar ul {
+        gap: 30px;
+    }
+
+    .logo-footer {
+        height: 120px;
+    }
+
+    .ticker-track {
+        gap: 80px;
+    }
+
+    .ticker-item img {
+        width: 150px;
+        height: 300px;
+    }
+}
+/* Mobile Styles */
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        padding: 0 15px;
+        height: 60px;
+    }
+
+    .logo {
+        font-size: 14px;
+    }
+
+    .logo img {
+        height: 70px;
+    }
+
+    .navbar ul {
+        gap: 10px;
+    }
+
+    .navbar ul li a {
+        font-size: 12px;
+    }
+
+    .logo-footer {
+        height: 90px;
+    }
+
+    .ticker-track {
+        gap: 40px;
+    }
+
+    .ticker-item img {
+        width: 100px;
+        height: 200px;
     }
 }

@@ -1,0 +1,125 @@
+
+/* About Page Accordion Styles */
+
+.accordion {
+  font-family: Times New Roman, Times, serif;
+  color: #1a1a1a;
+  max-width: 1000px;
+  width: 100%;
+}
+
+.accordion details {
+  border: none;
+  margin-bottom: 1.75rem;
+}
+
+.accordion summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  list-style: none;
+  border: none;
+  background: none;
+  padding: 0;
+  margin-bottom: 1.1rem;
+  font-size: 0.72rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #1a1a1a;
+  cursor: pointer;
+}
+
+.accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion summary:focus,
+.accordion summary:focus-visible {
+  outline: none;
+}
+
+.accordion summary::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-right: 1.2px solid currentColor;
+  border-bottom: 1.2px solid currentColor;
+  transform: rotate(-45deg); 
+  transition: transform 0.2s ease;
+}
+
+.accordion details[open] summary::after {
+  transform: rotate(45deg); 
+}
+
+.accordion-content {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.cv-entry {
+  margin-bottom: 1.25rem;
+}
+
+.cv-entry:last-child {
+  margin-bottom: 0;
+}
+
+.cv-entry p {
+  margin: 0;
+}
+
+.awards-list p {
+  margin: 0 0 0.25rem 0;
+}
+
+/* Contact link styles */
+
+a[href^="mailto:"] {
+  color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a[href^="mailto:"]:hover {color: rgb(253, 2, 90);
+    font-weight: bold;
+      cursor: pointer;}
+   
+      /* Responsiveness */
+      /*Tablet Styles*/
+      @media screen and (max-width: 1024px) {
+
+    .accordion {
+        max-width: 100%;
+    }
+
+    .accordion-content {
+        font-size: 0.93rem;
+    }
+}
+/*Mobile Styles*/
+@media screen and (max-width: 600px) {
+
+    .accordion details {
+        margin-bottom: 1.4rem;
+    }
+
+    .accordion summary {
+        font-size: 0.68rem;
+        gap: 7px;
+    }
+
+    .accordion-content {
+        font-size: 0.88rem;
+        line-height: 1.5;
+    }
+
+    .cv-entry {
+        margin-bottom: 1rem;
+    }
+
+    .awards-list p {
+        margin-bottom: 0.4rem;
+    }
+}

@@ -1,0 +1,107 @@
+
+/* Punisher Reading Article Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: Times New Roman, Times, serif;;
+}
+
+.page {
+  padding-block: 96px;
+  padding-inline: 40px;
+}
+
+.article {
+  max-inline-size: 620px;
+  margin-inline: auto;
+}
+
+.article-header {
+  margin-block-end: 52px;
+  text-align: center;
+  color: #1e1e1e;
+}
+
+.article-header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.article-credit {
+  max-inline-size: 646px;
+  margin: 11px auto 0;
+  font-size: 16px;
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.article-body {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.5;
+  text-align: start;
+}
+
+.article-body p {
+  margin: 0;
+}
+
+.article-body p + p {
+  margin-block-start: 1.5em;
+}
+
+/* Back to Published Work button styles */
+a { color: #1a1a1a;
+  text-decoration: none;
+  font-weight: 600; }
+ a:hover {color: rgb(253, 2, 90);
+    font-weight: bold;
+      cursor: pointer;}
+
+      /* Responsiveness */
+      /*Tablet Styles*/
+      @media screen and (max-width: 1024px) {
+
+  .page {
+    padding-block: 70px;
+    padding-inline: 30px;
+  }
+
+  .article {
+    max-inline-size: 580px;
+  }
+}
+
+/*Mobile Styles*/
+@media screen and (max-width: 600px) {
+
+  .page {
+    padding-block: 48px;
+    padding-inline: 20px;
+  }
+
+  .article-header {
+    margin-block-end: 35px;
+  }
+
+  .article-header h1 {
+    font-size: 21px;
+  }
+
+  .article-credit {
+    font-size: 14px;
+  }
+
+  .article-body {
+    font-size: 15px;
+  }
+}
